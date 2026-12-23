@@ -1,0 +1,4 @@
+Material photos (art/textures): Poly Haven, CC0, https://polyhaven.com
+Person and running movement: Microsoft Rocketbox, MIT, https://github.com/microsoft/Microsoft-Rocketbox
+Pictures in public/sprites are rendered with Blender from the scripts in art/ (run art/make.sh).
+Deer: "Stag" by Quaternius, CC0, https://poly.pizza/m/tQdzbZ1Cmw
